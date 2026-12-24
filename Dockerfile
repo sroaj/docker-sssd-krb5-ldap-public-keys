@@ -1,4 +1,4 @@
-FROM ubuntu:noble-20261110
+FROM ubuntu:noble-20261214
 # The above versions should be automatically updated by dependabot
 FROM phihos/sssd-krb5-ldap:latest
 
